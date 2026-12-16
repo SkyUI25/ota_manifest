@@ -3,6 +3,7 @@
     "response": [
         {
             "device": "m21 m31 m31s f41",
+            "rom_name": "Cirrus",
             "type": "partial",
             "md5": "68967a5eedf92d2af9412309422443b4",
             "size": 19293798,
@@ -12,6 +13,7 @@
         },
         {
             "device": "m21 m31 m31s f41",
+            "rom_name": "Cirrus",
             "type": "partial",
             "md5": "91adcc2fcdb94a1e6e9a3e459cf527c5",
             "size": 590348288,
@@ -21,6 +23,7 @@
         },
         {
             "device": "a51",
+            "rom_name": "Cirrus",
             "type": "partial",
             "md5": "f42feeea490b849d43d99c51156136fb",
             "size": 451000000,
@@ -30,12 +33,13 @@
         },
         {
             "device": "m21 m31 m31s f41",
+            "rom_name": "Azure",
             "type": "partial",
             "md5": "f42feeea490b849d43d99c51156136fb",
             "size": 451000000,
             "url": "https://github.com/SkyUI25/ota_manifest/releases/download/Test/test.zip",
             "changelog": "https://raw.githubusercontent.com/SkyUI25/ota_manifest/refs/heads/master/changelog.txt",
-            "version": "090000"
+            "version": "090001"
         }
     ]
 }
