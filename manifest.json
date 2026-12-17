@@ -32,7 +32,7 @@
             "version": "090005"
         },
         {
-            "device": "m31 m31s f41",
+            "device": "m21 m31 m31s f41",
             "rom_name": "Azure",
             "type": "partial",
             "md5": "f42feeea490b849d43d99c51156136fb",
